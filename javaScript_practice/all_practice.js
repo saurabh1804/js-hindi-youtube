@@ -30,10 +30,59 @@
 // console.log(newString);
 // console.log(newString.trim())
 
-const url="     https://saurabh.com/saurabh%20singh     "
-console.log(url);
-console.log(url.trim());
-console.log(url.replace('%20' , '-'));
-console.log(url.includes('saurabh-singh'));
-const gameName=new string('hitesh-hc')
-console.log(gameName.split('-'));
+// const url="     https://saurabh.com/saurabh%20singh     "
+// console.log(url);
+// console.log(url.trim());
+// console.log(url.replace('%20' , '-'));
+// console.log(url.includes('saurabh-singh'));
+// const gameName=new string('hitesh-hc')
+// console.log(gameName.split('-'));
+
+
+//nums and methods
+// const score=100
+// console.log(score);
+//const balance=new Number(100)
+// console.log(balance);
+// console.log(balance.toString());
+
+// console.log(typeof balance);
+// console.log(typeof balance.toString());
+// console.log(typeof balance.toString().length);
+
+// const otherNumber=123.8966
+// console.log(otherNumber.toPrecision(4));
+
+// const number=1000000
+// console.log(number.toLocaleString('en-In'));
+
+// console.log(Math);
+// console.log(Math.abs(4));
+// console.log(Math.round(2.333));
+// console.log(Math.round(2.566));
+// console.log(Math.ceil(4.2));
+// console.log(Math.floor(2.9));
+// console.log(Math.min(4,6,8,2,1));
+// console.log(Math.max(3,5,6,7,9));
+// console.log(Math.random());
+// console.log(Math.random()*10)+1;
+
+//let myDate=new Date()
+// console.log(myDate);
+// console.log(myDate.toString());
+// console.log(myDate.toISOString);
+// console.log(typeof myDate);
+//let myCreateDate=new Date(2023,0,23)
+// console.log(myCreateDate.toDateString());
+// console.log(myCreateDate.toLocaleString('en-In'));
+// console.log(myCreateDate.toLocaleDateString('en-In'));
+// console.log(myCreateDate.toLocaleString('en-Us'));
+
+//let myTimeStamp=Date.now()
+//console.log(myTimeStamp);
+//console.log(myCreateDate.getTime());
+// let myDate=new Date();
+// console.log(myDate);
+// console.log(myDate.toLocaleString('en-id'))
+// console.log(myDate.getMonth());
+// console.log(myDate.getMonth()+1);
