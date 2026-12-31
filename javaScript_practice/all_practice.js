@@ -216,61 +216,178 @@
 //}
 //console.log(loginUserMessage("saurabh"));
 
-// function loginUserMessage(username){
-//     if(username===undefined)
-//       //  console.log("please enter the user name");
-//     return `${username} just loggedIn`
-// }
-// //console.log(loginUserMessage());
+// // function loginUserMessage(username){
+// //     if(username===undefined)
+// //       //  console.log("please enter the user name");
+// //     return `${username} just loggedIn`
+// // }
+// // //console.log(loginUserMessage());
 
-// function calculateCartPrice(number1,number2){
-//     return number1+number2;
-// }
-// //console.log(calculateCartPrice(400,500));
+// // function calculateCartPrice(number1,number2){
+// //     return number1+number2;
+// // }
+// // //console.log(calculateCartPrice(400,500));
 
-// function calculateCartPrice(number1){
-//     return number1;
-// }
-// //console.log(calculateCartPrice(400,500,600,700));
+// // function calculateCartPrice(number1){
+// //     return number1;
+// // }
+// // //console.log(calculateCartPrice(400,500,600,700));
 
-// function calculateCartPrice(...number1){
-//     return number1
-// }
-// //console.log(calculateCartPrice(400,500,600,700));
+// // function calculateCartPrice(...number1){
+// //     return number1
+// // }
+// // //console.log(calculateCartPrice(400,500,600,700));
 
-// function calculateCartPrice(values1,values2,...numbers1){
-//     return numbers1;
+// // function calculateCartPrice(values1,values2,...numbers1){
+// //     return numbers1;
+// // }
+// // console.log(calculateCartPrice(100,200,300,400,500));
+
+// // const user={
+// //     username:"saurabh",
+// //     price:200030303
+// // }
+// // function handleObject(anyObject){
+// //     console.log(`user name is{anyObject.username} and price is{anyObject.price}`);
+// // }
+// // handleObject(user)
+// // handleObject({
+// //     username:"saurabh",
+// //     price:399
+// // })
+
+// // const myNewArray=[10,20,30,40];
+// // function returnSecondValue(getArray){
+// //    return getArray;
+// // }
+// // console.log(returnSecondValue(myNewArray));
+// // console.log(returnSecondValue([3322,232,3233,2323]));
+
+// // /*   SCOPE FUNCTION     */
+// // let a=300
+// // if(true){
+// //     let a=10
+// //     const b=20
+// //     var c=30
+// //     console.log("inner:",a);
+// // }
+// // console.log(a);
+// // console.log(b);
+// // console.log(c);
+
+// /*        NESTED SCOPE      */
+
+// function one(){
+//     const username="saurabh"
+//     function two(){
+//         const website="youtube"
+//         //console.log(username/website);
+//     }
+//    // console.log(username);
+//    // two()
 // }
-// console.log(calculateCartPrice(100,200,300,400,500));
+// //one()
+
+// if(true){
+//     const username="saurabh"
+//     if(username==="saurabh"){
+//         const website="youtube"
+//     //    console.log(username+website);
+//   //      console.log(website);
+//     }
+// //      console.log(username);
+// }
+
+// //console.log(addOne(5));
+// function addOne(num){
+//     return num+1;
+// }
+// addOne(5);
+
+// //console.log(addTwo(5));
+// const addTwo=function addTwo(num){
+//     return num+1;
+// }
+// addTwo(5)
+// //console.log(addTwo(5));
+
+// /*            #####   AERO_FUNCTION     ######         */
 
 // const user={
 //     username:"saurabh",
-//     price:200030303
+//     price:99,
+//     welcomeMessage:function(){
+//     //    console.log(`${this.username} welcome to website`);
+//   //      console.log(this);
+//     }
 // }
-// function handleObject(anyObject){
-//     console.log(`user name is{anyObject.username} and price is{anyObject.price}`);
+// user.welcomeMessage();
+// user.username="Saurabh";
+// user.welcomeMessage();
+// //console.log(this);
+// function chai(){
+//     //console.log(this);
 // }
-// handleObject(user)
-// handleObject({
-//     username:"saurabh",
-//     price:399
-// })
+// chai();
+// //function chai(){
+//     let username="saurabh"
+//     //console.log(this.username);
+// }
+// chai();
 
-const myNewArray=[10,20,30,40];
-function returnSecondValue(getArray){
-   return getArray;
-}
-console.log(returnSecondValue(myNewArray));
-console.log(returnSecondValue([3322,232,3233,2323]));
+// const chai=function(){
+//     let username="saurabh"
+//     console.log(username);
+// }
+// chai();
 
-/*   SCOPE FUNCTION     */
-let a=300
-if(true){
-    let a=10
-    const b=20
-    var c=30
-    console.log("inner:",a);
+// const chai=()=>{
+//     let username="saurabh"
+//     console.log(username)
+// }
+// chai();
+
+// const addTwo=(num1,num2)=>{
+//     return num1+num2;
+//}
+//addTwo();
+//console.log(addTwo(3,4));
+
+// const addTwo=(num1,num2)=>num1+num2
+// console.log(addTwo(5,3));
+
+// let addThree=(num1,num2,num3)=>num1+num2+num3
+// console.log(addThree(5,4,9));
+
+//IIFE
+
+// function chai(){
+//     console.log(`DB CONNECTED`);
+// }
+// chai();
+
+// (function chai(){
+//     console.log(`DB CONNECTED`);
+// })();
+
+// (function chaiAurCode(){
+//     console.log(`DB CONNECTED`);
+// })();
+
+// (()=>{
+//     console.log(`DB CONNECTED`);
+// });
+
+// ((name)=>{
+//     console.log(`DB CONNECTED TWO ${name}`)
+// })('saurabh');
+
+let val1=10;
+let val2=5;
+function addNum(num1,num2){
+    let total=num1+num2;
+    return total;
+
 }
-console.log(a);
-console.log(b);
-console.log(c);
+let result1=addNum(val1,val2);
+let result2=addNum(10,2);
