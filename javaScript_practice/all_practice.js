@@ -382,12 +382,173 @@
 //     console.log(`DB CONNECTED TWO ${name}`)
 // })('saurabh');
 
-let val1=10;
-let val2=5;
-function addNum(num1,num2){
-    let total=num1+num2;
-    return total;
+// let val1=10;
+// let val2=5;
+// function addNum(num1,num2){
+//     let total=num1+num2;
+//     return total;
 
+// }
+// let result1=addNum(val1,val2);
+// let result2=addNum(10,2);
+
+
+
+/*       ####### CONTROL FLOW    #######           */
+
+// if(2==="2"){
+//     //console.log("executed");
+// }
+// //console.log("executed");
+
+// if(2!=3){
+//     console.log("executed");
+// }
+
+// const temperature=41;
+// if(temperature<50){
+//     console.log("temperature is grater than 41");
+// }
+// else{
+//     console.log("temperature is less than 41");
+// }
+
+// const score=200
+// if(score>100){
+//     const power="fly"
+//     console.log(`saurabh is always for prepare ${power}`);
+// }
+
+// const marks=31;
+// if(marks==80){
+//     console.log("mohan passed exam 1st position take a price a car");
+// }
+// else if(marks<80 && marks>70){
+//     console.log("mohan passed exam 2nd position take a mobile");
+// }
+// else if(marks<40 && marks>30){
+//     console.log("mohan passed exam 3rd position no take reward and punished own parents");
+
+// }
+// else{
+//     console.log("mohan not passed exam");
+// }
+
+
+// const loggedInFromEmail=true
+// const userloggedIn=true
+// const dabitCard=true
+// const loggedInFromGoogle=false
+// if(userloggedIn && dabitCard){
+//     console.log("Allow to buy a course");
+// }
+
+/*         #####      SWITCH       #####          */
+
+// const month=3;
+// switch(month){
+//     case 1:
+//         console.log("januaray");
+//         break;
+//         case 2:
+//             console.log("february");
+//             break;
+//             case 3:
+//                 console.log("march");
+//                 break;
+//                 case 4:
+//                     console.log("april");
+//                     break;
+//                     case 5:
+//                         console.log("default case match");
+//                         break;
+// }
+
+
+/*              #####     turthy.js        ####          */
+// const userEmail=[]; //"@saurabh1804" // ""
+// if(userEmail){
+//     console.log("got user email");
+// }
+// else{
+//     console.log("don't have user email");
+// }
+
+// if(userEmail.length===0){
+//     console.log("Array is empty");
+// }
+
+// const emptyObj={}
+// if(Object.keys(emptyObj).length==0){
+//     console.log("object is empty");
+// }
+
+
+//nullish coalescing operator(??):null undefined
+
+// let val1;
+// //val1=5??10
+// //val1=null??
+// val1=undefined??15
+// //val1=null?10??10
+// console.log(val1);
+
+
+// condition?true:false
+// const iceTeaPrice=100
+// iceTeaPrice>=80?console.log("less than 80"):
+// console.log("more than 80");
+
+// for(let i=0;i<=10;i++){
+//     const element=i;
+//     console.log(element);
+// }
+
+// for(let i=0;i<=10;i++){
+//     const element=i;
+//     if(element==5){
+//         console.log("5 is the best number");
+//     }
+// }
+
+// for(let i=0;i<=10;i++){
+//     console.log(`outer loop value: ${i}`);
+//     for(let j=0;j<=10;j++){
+//         console.log(`inner loop value: ${j}`);
+//     }
+// }
+
+// let myArray=["flash","batman","superman"]
+// console.log(myArray.length);
+// for(let index=0;index<myArray.length;index++){
+//     const element=myArray[index];
+//     console.log(element);
+// }
+
+//BREAK
+
+for(let music=1;music<=10;music++){
+     if(music==5){
+         console.log(`music`);
+         break;
+     }
+      console.log(`music play only 5 time: ${music}`);
 }
-let result1=addNum(val1,val2);
-let result2=addNum(10,2);
+ console.log("music play only 5 time:");
+ //console.log(`music play is continue ${music}`);
+
+for(let i=1;i<=20;i++){
+    if(i==10){
+        console.log(i);
+        break;
+    }
+   // console.log("i is running:",i);
+}
+
+// // continue
+// for(let i=1;i<=10;i++)
+// {
+//     if(i==6);
+//     continue;
+    
+// }
